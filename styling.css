@@ -1,0 +1,139 @@
+body{
+    font-family: Arial, sans-serif;
+    align-items: left;
+    background-color:rgb(236, 227, 207);
+}
+
+
+header{
+    margin: -8px;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align:center;
+    background-color:rgb(73, 5, 5);
+
+}
+
+.container-1{
+    font-family: Arial, sans-serif;
+    background-color:rgb(242, 242, 242);
+    color:rgb(0,0,0);
+    margin-right: 310px;
+    margin-left: 310px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top:1px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.container-2{
+    font-family: Arial, sans-serif;
+    background-color:rgb(242, 242, 242);
+    color:rgb(0, 0, 0);
+    margin-right: 310px;
+    margin-left: 310px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    border-radius: 5px;
+}
+
+
+.container-3{
+    font-family: Arial, sans-serif;
+    background-color:rgb(242, 242, 242);
+    color:rgb(0,0,0);
+    margin-right: 310px;
+    margin-left: 310px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    border-radius: 5px;
+}
+
+
+.container-4{
+    font-family: Arial, sans-serif;
+    background-color:rgb(242, 242, 242);
+    color:rgb(0,0,0);
+    margin-right: 310px;
+    margin-left: 310px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    border-radius: 5px;
+}
+
+.container-5{
+    font-family: Arial, sans-serif;
+    background-color:rgb(242, 242, 242);
+    color:rgb(0,0,0);
+    margin-right: 310px;
+    margin-left: 310px;
+    padding-left: 10px;
+    padding-top: 1px;
+    border-radius: 5px;
+
+}
+
+
+h5{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: rgb(141, 139, 139);
+    
+}
+
+.date-faded{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: rgb(141, 139, 139);
+    
+}
+
+.time-faded{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: rgb(141, 139, 139);
+    
+}
+
+.button1{
+    background-color:rgb(94, 3, 3);
+    color: rgb(255,255,255);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    padding: 7px 13px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.25); /* Subtle crisp edge */
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button1:hover{
+    transform: translateY(-2px); /* Subtle upward lift */
+    box-shadow: 0 4px 10px rgba(84, 69, 229, 0.25); /* Soft drop shadow */
+}
+
+.button2{
+    background-color:rgb(94, 3, 3);
+    color: rgb(255,255,255);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    padding: 7px 15px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.25); /* Subtle crisp edge */
+    cursor: pointer;
+    margin-left: 40%;
+    transition: all 0.2s ease;
+    
+}
+
+.button2:hover{
+    transform: translateY(-2px); /* Subtle upward lift */
+    box-shadow: 0 4px 10px rgba(84, 69, 229, 0.25); /* Soft drop shadow */
+}
+

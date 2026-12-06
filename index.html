@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Complaint Form</title>
+    <link rel="stylesheet" href="styling.css">
+</head>
+
+<style>
+    .first-name{
+            width: 280px;
+        }
+
+    .last-name{
+            width: 280px;
+        }
+
+    .employee-number{
+        width: 578px;
+    }
+
+    .email{
+        width: 578px;
+    }
+
+    .Phone{
+        width: 578px;
+    }
+    
+    .Dept{
+        width: 578px;
+    }
+
+
+    .Position{
+        width: 578px;
+    }
+
+
+    .Date{
+        width: 578px;
+    }
+
+
+    .Time{
+        width: 578px;
+    }
+
+
+
+    .Location{
+        width: 578px;
+    }
+
+
+    .desc{
+        width: 578px;
+        height: 70px;
+    }
+
+
+    .witnesses{
+        width: 578px;
+        height: 20px;
+    }
+
+
+    .resolution{
+        width: 578px;
+        height: 50px
+    }
+
+
+    </style>
+
+
+<body>
+
+    <header>
+        <br>
+        <h1>Employee Complaint Form</h1>
+        <br>
+    </header>
+
+    <h5>Confidential</h5>
+
+
+    <div class="container-1">
+    <p>Section 1: Employee Information</p>
+    <hr>
+    <label>Employee Name</label>
+    <div class="name-fields">
+    <div>
+    <input type="text" class="first-name">
+    <input type="text" class="last-name">
+    </div>
+    </div>
+    <small>First Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Last Name</small>
+    <br>
+    <br>
+    <label>Employee ID Number</label>
+    <br>
+    <input type="number" class="employee-number">
+    <br>
+    <input type="text" class="email" placeholder="Email Address">
+    <br>
+    <input type="number" class="Phone" placeholder="Phone Number">
+    <br>
+    <br>
+    <label>Department</label>
+    <br>
+    <input type="text" class="Dept">
+    <br>
+    <label>Position</label>
+    <br>
+    <input type="text" class="Position">
+    <br>
+    <br>
+    </div>
+
+    <br>
+    
+
+    <div class="container-2">
+        <p>Section 2: Incident Details</p>
+        <hr>
+    <label>Date of Incident</label>
+    <br>
+    <input type="number" class="Date" >
+    <br>
+    <small class="date-faded">dd-MMMM-yyyy</small>
+    <br>
+    <input type="text" class="Time" placeholder="Time of Incident ">
+    <br>
+    <small class="time-faded">hh:mm AM/PM</small>
+    <br>
+    <label>Location of Incident</label>
+    <br>
+    <input type="text" class="Location">
+    <br>
+    <br>
+    </div>
+
+    <br>
+
+
+     <div class="container-3">
+        <p>Section 3: Complaint Description</p>
+        <hr>
+    <label>Nature of Complaint</label>
+    <br>
+    <input type="radio">
+    <label>Discrimination</label>
+    <br>
+    <input type="radio">
+    <label>Conflict with Co-worker</label>
+    <br>
+    <input type="radio">
+    <label>Workplace Safety Concern</label>
+    <br>
+    <input type="radio">
+    <label>Other</label>
+    <br>
+    <br>
+    <label>Description of Incident</label>
+    <br>
+    <textarea rows="3" class="desc"></textarea>
+    <br>
+    <br>
+    <label>Witnesses(if any)</label>
+    <br>
+    <textarea rows="2" class="witnesses"></textarea>
+    <br>
+    <br>
+    <button class="button1">Choose file</button> 
+    <label>Attach Evidence (optional)</label>
+    <br>
+    <br>
+    </div>
+
+    <br>
+
+
+    <div class="container-4">
+        <p>Section 4: Resolution</p>
+        <hr>
+    <label>Desired Resolution/Outcome</label>
+    <br>
+    <textarea rows="3" class="resolution"></textarea>
+    <br>
+    <br>
+    </div>
+
+
+    <br>
+
+     <div class="container-5">
+        <p>Section 5: Acknowledgement</p>
+        <hr>
+    <input type="radio">
+    <label>I acknowledge that the information provided in this complaint form is true and accurate to the best of my knowledge.</label>
+    <br>
+    <br>
+        <button  class="button2" type="button">Submit</button>
+    <br>
+    <br>
+    </div>
+    
+
+</body>
+</html>
+
+
+
+
+
