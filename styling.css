@@ -2,11 +2,12 @@ body{
     font-family: Arial, sans-serif;
     align-items: left;
     background-color:rgb(236, 227, 207);
+    margin: 0;
 }
 
 
 header{
-    margin: -8px;
+    margin: 0;
     font-family: Arial, sans-serif;
     color: white;
     text-align:center;
@@ -18,25 +19,29 @@ header{
     font-family: Arial, sans-serif;
     background-color:rgb(242, 242, 242);
     color:rgb(0,0,0);
-    margin-right: 310px;
-    margin-left: 310px;
+    max-width: 620px;
+    width: calc(100% - 24px);
+    margin: 0 auto;
     padding-left: 10px;
     padding-right: 10px;
     padding-top:1px;
     text-align: left;
     border-radius: 5px;
+    box-sizing: border-box;
 }
 
 .container-2{
     font-family: Arial, sans-serif;
     background-color:rgb(242, 242, 242);
     color:rgb(0, 0, 0);
-    margin-right: 310px;
-    margin-left: 310px;
+    max-width: 620px;
+    width: calc(100% - 24px);
+    margin: 0 auto;
     padding-left: 10px;
     padding-right: 10px;
     padding-top: 1px;
     border-radius: 5px;
+    box-sizing: border-box;
 }
 
 
@@ -44,12 +49,14 @@ header{
     font-family: Arial, sans-serif;
     background-color:rgb(242, 242, 242);
     color:rgb(0,0,0);
-    margin-right: 310px;
-    margin-left: 310px;
+    max-width: 620px;
+    width: calc(100% - 24px);
+    margin: 0 auto;
     padding-left: 10px;
     padding-right: 10px;
     padding-top: 1px;
     border-radius: 5px;
+    box-sizing: border-box;
 }
 
 
@@ -57,23 +64,28 @@ header{
     font-family: Arial, sans-serif;
     background-color:rgb(242, 242, 242);
     color:rgb(0,0,0);
-    margin-right: 310px;
-    margin-left: 310px;
+    max-width: 620px;
+    width: calc(100% - 24px);
+    margin: 0 auto;
     padding-left: 10px;
     padding-right: 10px;
     padding-top: 1px;
     border-radius: 5px;
+    box-sizing: border-box;
 }
 
 .container-5{
     font-family: Arial, sans-serif;
     background-color:rgb(242, 242, 242);
     color:rgb(0,0,0);
-    margin-right: 310px;
-    margin-left: 310px;
+    max-width: 620px;
+    width: calc(100% - 24px);
+    margin: 0 auto;
     padding-left: 10px;
+    padding-right: 10px;
     padding-top: 1px;
     border-radius: 5px;
+    box-sizing: border-box;
 
 }
 
@@ -118,6 +130,7 @@ h5{
 }
 
 .button2{
+    display: block;
     background-color:rgb(94, 3, 3);
     color: rgb(255,255,255);
     font-size: 15px;
@@ -127,7 +140,7 @@ h5{
     border-radius: 6px;
     border: 1px solid rgba(255, 255, 255, 0.25); /* Subtle crisp edge */
     cursor: pointer;
-    margin-left: 40%;
+    margin: 0 auto;
     transition: all 0.2s ease;
     
 }
@@ -137,3 +150,13 @@ h5{
     box-shadow: 0 4px 10px rgba(84, 69, 229, 0.25); /* Soft drop shadow */
 }
 
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .first-name,
+    .last-name {
+        max-width: 100%;
+    }
+}
